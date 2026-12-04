@@ -97,6 +97,16 @@ Use this section to outline areas that you want to continue focusing on in futur
 
 - This project could use grid to factor the css code. If I know React, this junior project maybe a good fit for a start.
 
+- I proud to use AI to review and refactor my code to fit with project points. They are very helpful. But I can't rely on it to write everything otherwise you can't learnt to code and find the joy to solve problems. I spent more time tinkering on this project than others. I think I find small little mistake here and there with rem, em, and font sizes. Tell me what you think about it. I also haven't used the clamp technique so I don't know what it is.
+
+- The challenges: only one rating should look selected, mobile overflow, hover and focus state, use better form controls.
+- How to overcome: 
+
+1. remove the class from all buttons and only add the active class to the selected button.
+2. Fix padding and width size of the content. Add media screen and min width for 320px screen.
+3. add hover and focus-visible for tab users
+4. Keep input=button. I do not change it to radio buttons as suggested.
+
 ### Useful resources
 
 MDN sources and Google AI.
