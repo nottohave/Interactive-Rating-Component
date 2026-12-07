@@ -1,5 +1,4 @@
 const numbers = document.querySelectorAll(".number");
-const groupNumbers = document.querySelector(".buttons-group");
 const submit = document.querySelector(".submit-mobile");
 const content = document.querySelector(".content");
 const thankyouState = document.querySelector(".thankyou-state");
@@ -20,8 +19,8 @@ numbers.forEach((number, index) => {
 
 const handleSubmit = (e) => {
     e.preventDefault(e);
-    submit.style.backgroundColor = "var(--white)"
     if (loggedRate === 0) {
+        submit.style.backgroundColor = "var(--white)"
         errorMessage.style.display = "block";
         errorMessage.textContent = 'Choose your rating';
     } else {
