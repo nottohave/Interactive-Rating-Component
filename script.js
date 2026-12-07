@@ -25,10 +25,9 @@ numbers.forEach((number, index) => {
 const handleSubmit = (e) => {
     e.preventDefault(e);
     if (loggedRate === 0) {
-        submit.style.backgroundColor = "var(--white)"
         errorMessage.style.display = "block";
-        errorMessage.textContent = 'Choose your rating';
     } else {
+        submit.style.backgroundColor = "var(--white)"
         errorMessage.style.display = "none";
         content.style.display = "none";
         thankyouState.style.display = "flex";
