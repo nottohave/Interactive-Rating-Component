@@ -20,7 +20,7 @@
 }
 
 @media screen and (min-width: 320px) {
-        body {
+    body {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -31,7 +31,7 @@
     }
 
     main {
-        width: 15em;
+        width: min(23.44em, calc(100% - 2rem));
         background-color: var(--grey-950);
         border-radius: 1.25em; 
         display: flex;
@@ -75,6 +75,15 @@
         justify-content: space-evenly;
     }
 
+    fieldset {
+        border: none;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        width: 100%;
+        padding: 10px;
+    }
+
     .number {
         width: 2.625em;
         height: 2.625em;
@@ -114,6 +123,7 @@
 
     .submit-mobile:hover {
         cursor: pointer;
+        background-color: var(--white);
     }
 
     .submit-mobile:focus-visible {
@@ -170,141 +180,48 @@
 
 @media screen and (min-width: 375px) {
 
-    body {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-direction: column;
-        min-height: 100vh;
-        background-color: var(--black);
-        font-family: "Overpass";
-    }
-
     main {
         width: 23.44em;
-        background-color: var(--grey-950);
-        border-radius: 1.25em; 
-        display: flex;
-        flex-direction: column;
-        color: var(--white)        
     }
 
     .content {
         padding: 1.25em;
-        display: flex;
-        flex-direction: column;
-        gap: 1.5em;
     }
 
     .img-star {
         width: 2.5em;
         height: 2.5em;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        background-color: var(--grey-900);
-        border-radius: 50%;
     }
 
     h1 {
         font-size: 1.2rem;
-        font-weight: 600;
-        line-height: 1.875rem;
     }
 
     p {
-        font-size: 0.7rem;
-        font-weight: 400;
-        line-height: 1.375rem;
-        color: var(--grey-500);
-    }
-
-    .buttons-group {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-evenly;
-    }
-
-    .number {
-        width: 2.625em;
-        height: 2.625em;
-        border-radius: 50%;
-        border: none;
-        background-color: var(--grey-900);
-        color: var(--grey-500)
-    }
-
-    .number:hover {
-        background-color: var(--orange);
-        cursor: pointer;
-    }
-
-    .number.active {
-        background-color: var(--white);
-        color: var(--black);
-    }
-
-    .submit-mobile {
-        width: 100%;
-        height: 3.125em;
-        border-radius: 1.40625em;
-        background-color: var(--orange);
-        font-size: 0.875rem;
-        font-weight: 600;
-        line-height: 1.125rem;
-        text-transform: uppercase;
-        letter-spacing: 1.87px;
-        border: none
-    }
-
-    .submit-mobile:hover {
-        cursor: pointer;
-    }
-
-    .error-message {
-        display: none;
-    }
-
-
-    .thankyou-state {
-        display: none;
-        flex-direction: column;
-        gap: 1.5em;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-        padding: 2em 1.5em;
+        font-size: 1rem;
     }
 
     .thankyou-message {
-        color: var(--orange);
         width: 10.5em;
         height: 2em;
-        border-radius: 1.40625em;
-        background-color: darkblue;
         font-size: 0.875rem;
-        line-height: 1.375rem;
-        font-weight: 400;
     }
 
     h2 {
         font-size: 1.5rem;
         line-height: 1.875rem;
-        font-weight: 600;
     }
 
     .thankyou-state p {
         font-size: 0.875rem;
-        font-weight: 400;
         line-height: 1.375rem;
-        color: var(--grey-500);
     }
 }
 
 @media screen and (min-width: 768px) {
     main {
         width: 25.75em;
-        height: 26em;
+        height: unset;
     }
 
     .content {
@@ -354,8 +271,7 @@
     }
 
     .thankyou-state p {
-        font-size: 1.5rem;
-        line-height: 0.923rem;
+        font-size: 1rem;
     }
 }
 
