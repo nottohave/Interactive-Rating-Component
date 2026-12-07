@@ -4,7 +4,10 @@ const content = document.querySelector(".content");
 const thankyouState = document.querySelector(".thankyou-state");
 const thankyouMessage = document.querySelector(".thankyou-message");
 const errorMessage = document.querySelector(".error-message");
+const h2 = document.querySelector("h2");
 let loggedRate = 0
+
+thankyouState.style.display = "none";
 
 numbers.forEach((number, index) => {
     number.addEventListener("click", (e)=> {
@@ -28,7 +31,8 @@ const handleSubmit = (e) => {
         content.style.display = "none";
         thankyouState.style.display = "flex";
         thankyouMessage.textContent = `You selected ${loggedRate} out of 5`;
-
+        h2.focus();
+        document.title = h2.textContent;
     }
 
 }
