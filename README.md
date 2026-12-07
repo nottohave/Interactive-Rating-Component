@@ -95,7 +95,7 @@ const buttons = document.querySelectorAll(".action-btn");
   });
   ```
 
-
+[h2 title focus](https://dev.to/robdodson/managing-focus-64l) This article teaches me how to move focus on the header of the Thank you state message, so screen reader know after selecting a rating.
 
 ### Continued development
 
