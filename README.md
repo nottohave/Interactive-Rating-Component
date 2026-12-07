@@ -53,10 +53,10 @@ Users should be able to:
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
+- JavaScript
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
 
 To see how you can add code snippets, see below:
 
@@ -88,12 +88,10 @@ const buttons = document.querySelectorAll(".action-btn");
   });
   ```
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
 
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
 
 - This project could use grid to factor the css code. If I know React, this junior project maybe a good fit for a start.
 
@@ -112,8 +110,6 @@ Use this section to outline areas that you want to continue focusing on in futur
 MDN sources and Google AI.
 
 ### AI Collaboration
-
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
 
 - What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
 - How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
@@ -155,7 +151,5 @@ The body is currently pure black in style.css, rather than the guide’s Grey 95
 
 
 ## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
 
 Frontend Mentor, Google and Github.
