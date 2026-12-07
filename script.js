@@ -15,8 +15,10 @@ numbers.forEach((number, index) => {
         loggedRate = Number(index + 1);
         numbers.forEach((num) => {
             num.classList.remove("active");
+            num.setAttribute("aria-pressed", "false");
         });
         number.classList.add("active");
+        number.setAttribute("aria-pressed", "true");
     })
 })
 
