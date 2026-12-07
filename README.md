@@ -2,7 +2,7 @@
 
 This is a solution to the [Interactive rating component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/interactive-rating-component-koxpeBUmI). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
 
-Hello, I have completed the Interactive rating component solution. This helps me think about user interface. When they click the rating and store it in a variable then later a submition. I had a lot of fun doing this challenge. I hope you are too. 
+Hello, I have completed the Interactive rating component solution. This helps me think about user interface. When they click the rating and store it in a variable then later a submition. Basically, the user will be able to select a rating (1 to 5) and submit the form. A thank you message will appear showing the rating along with the message.
 
 ## Table of contents
 
@@ -51,7 +51,6 @@ Users should be able to:
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
-- CSS Grid
 - Mobile-first workflow
 - JavaScript
 
@@ -76,9 +75,17 @@ To see how you can add code snippets, see below:
       background-color: var(--grey-900);
       border-radius: 50%;
   }
+/* Responsive layout for 320px 375px */
+  @media screen and (min-width: 320px) {
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
 ```
 ```js
 // To make buttons in the thank you 
+// rating interaction - focus on the currect rating or selection that the user choose
 const buttons = document.querySelectorAll(".action-btn");
 
   buttons.forEach((button, index) => {
@@ -91,7 +98,6 @@ const buttons = document.querySelectorAll(".action-btn");
 
 
 ### Continued development
-
 
 - This project could use grid to factor the css code. If I know React, this junior project maybe a good fit for a start.
 
